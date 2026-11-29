@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CyberSafe Campus | Cybersecurity Awareness for College Students</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#" class="logo">🛡️ CyberSafe<span>Campus</span></a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#threats">Campus Threats</a></li>
+          <li><a href="#phishing">Spot the Phish</a></li>
+          <li><a href="#habits">Safe Habits</a></li>
+          <li><a href="#emergency" class="btn-alert">Got Hacked?</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <span class="badge">Student Digital Survival Hub</span>
+        <h1>Stay Smart. Stay Safe.<br>Protect Your Campus Life.</h1>
+        <p>
+          From fake scholarship emails to unsecured campus Wi-Fi, college students are prime targets for cyber criminals. Learn how to spot scams and lock down your accounts in minutes.
+        </p>
+        <div class="hero-buttons">
+          <a href="#phishing" class="btn btn-primary">Try the Phishing Challenge</a>
+          <a href="#threats" class="btn btn-outline">Explore Top Scams</a>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <h3>Quick Campus Security Check</h3>
+        <ul class="check-list">
+          <li>✔ Unique passwords for student email &amp; e-wallets</li>
+          <li>✔ Two-Factor Authentication (2FA) turned ON</li>
+          <li>✔ Never clicking urgent "account suspension" links</li>
+          <li>✔ Avoiding cracked software &amp; sketchy PDFs</li>
+          <li>✔ Logging out on shared computer lab PCs</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Top Campus Threats Section -->
+  <section id="threats" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Top 4 Cyber Threats Targeting Students</h2>
+        <p>Recognize the most common traps on campus before you click.</p>
+      </div>
+
+      <div class="cards-grid">
+        <article class="card">
+          <div class="card-icon">🎣</div>
+          <h3>Phishing Emails</h3>
+          <p>Fake messages pretending to be your university registrar, IT help desk, or a scholarship office asking for your password.</p>
+          <span class="tag danger">High Risk</span>
+        </article>
+
+        <article class="card">
+          <div class="card-icon">📶</div>
+          <h3>Fake Public Wi-Fi</h3>
+          <p>Rogue hots pot in cafés or dorms named "Free_Campus_WiFi" designed to intercept your logins and messages.</p>
+          <span class="tag warning">Medium Risk</span>
+        </article>
+
+        <article class="card">
+          <div class="card-icon">🦠</div>
+          <h3>Malware in Free Downloads</h3>
+          <p>Cracked apps, pirated textbooks, and shady browser extensions that secretly install key loggers or ransomware.</p>
+          <span class="tag danger">High Risk</span>
+        </article>
+
+        <article class="card">
+          <div class="card-icon">🔑</div>
+          <h3>Password Reuse</h3>
+          <p>Using the exact same password across social media, gaming sites, and your official student portal.</p>
+          <span class="tag warning">Common Mistake</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive CSS-Only Phishing Simulator -->
+  <section id="phishing" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <h2>Interactive Challenge: Spot the Phish</h2>
+        <p>Inspect the email below. Can you tell if it is legitimate or a scam?</p>
+      </div>
+
+      <div class="email-mockup">
+        <div class="email-header">
+          <p><strong>From:</strong> University IT Support &lt;admin@univ-portal-verify-help.com&gt;</p>
+          <p><strong>Subject:</strong> URGENT: Your Student Account Will Be Deleted in 2 Hours!</p>
+        </div>
+        <div class="email-body">
+          <p>Dear Student,</p>
+          <p>
+            Our system detected unusual activity on your school email. Failure to confirm your student ID and password within 2 hours will result in permanent suspension of your enrollment records.
+          </p>
+          <p class="fake-link-box">👉 http://univ-login-security-check.net/verify</p>
+          <p>Regards,<br>Campus IT Department</p>
+        </div>
+
+        <!-- CSS Checkbox Hack to Reveal Answer -->
+        <div class="reveal-wrapper">
+          <input type="checkbox" id="reveal-answer" class="toggle-input" />
+          <label for="reveal-answer" class="btn btn-primary reveal-btn">Reveal Red Flags</label>
+
+          <div class="answer-box">
+            <h4>🚨 Verdict: PHISHING SCAM! Here is why:</h4>
+            <ul>
+              <li><strong>Suspicious Sender Domain:</strong> Uses <code>@univ-portal-verify-help.com</code> instead of an official <code>.edu</code> or school domain.</li>
+              <li><strong>Artificial Urgency:</strong> Threatens account deletion in "2 hours" to make you panic without thinking.</li>
+              <li><strong>Generic Greeting:</strong> Says "Dear Student" instead of your actual name.</li>
+              <li><strong>Unsecured Fake Link:</strong> Uses <code>http://</code> and an external website to steal your login credentials.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Safe Campus Habits Section -->
+  <section id="habits" class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2>Daily Cyber Hygiene for Students</h2>
+        <p>Simple habits that block 99% of common attacks.</p>
+      </div>
+
+      <div class="habits-grid">
+        <div class="habit-item">
+          <h3>1. Use Strong Passphrases</h3>
+          <p>Combine 3–4 random words with numbers and symbols (e.g., <code>Coffee!Library#Mango2026</code>) instead of your birthday or student number.</p>
+        </div>
+        <div class="habit-item">
+          <h3>2. Turn On 2FA Everywhere</h3>
+          <p>Enable Two-Factor Authentication on your school email, Messenger, and e-wallets so a stolen password isn't enough to break in.</p>
+        </div>
+        <div class="habit-item">
+          <h3>3. Lock Your Devices</h3>
+          <p>Always press <strong>Win + L</strong> (Windows) or <strong>Ctrl + Cmd + Q</strong> (Mac) when stepping away from library or lab computers.</p>
+        </div>
+        <div class="habit-item">
+          <h3>4. Check Before You Scan QR Codes</h3>
+          <p>Preview the URL before opening QR codes posted on campus bulletin boards or payment counters.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Emergency Action Plan -->
+  <section id="emergency" class="section section-emergency">
+    <div class="container">
+      <h2>🚨 Clicked a Suspicious Link or Got Hacked?</h2>
+      <p>Follow these 4 steps immediately:</p>
+      <div class="steps-grid">
+        <div class="step-card"><span>1</span> Disconnect from Wi-Fi / mobile data immediately.</div>
+        <div class="step-card"><span>2</span> Change your passwords from a clean, separate device.</div>
+        <div class="step-card"><span>3</span> Enable 2FA and log out of all active sessions.</div>
+        <div class="step-card"><span>4</span> Report the incident to your Campus IT Help desk.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2026 CyberSafe Campus | Student Cybersecurity Awareness Project</p>
+    </div>
+  </footer>
+</body>
+</html>
